@@ -1,0 +1,14 @@
+{
+  "route": "answer",
+  "reason": "A complete sentence covers all content terms.",
+  "evidence": [
+    {
+      "source": "launch.md",
+      "page": 1,
+      "sentence": 1,
+      "text": "The Atlas release is scheduled for 18 March.",
+      "coverage": 1.0
+    }
+  ],
+  "answer": "The Atlas release is scheduled for 18 March."
+}
