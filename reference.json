@@ -1,0 +1,38 @@
+{
+  "metrics": {
+    "Questions": 1,
+    "Answer": 1,
+    "Sources": 24
+  },
+  "columns": [
+    "Question",
+    "Decision",
+    "Passage",
+    "Source",
+    "Score"
+  ],
+  "rows": [
+    [
+      "Which NFL team represented the AFC at Super Bowl 50?",
+      "Answer",
+      "The American Football Conference (AFC) champion Denver Broncos defeated the National Football Conference (NFC) champion Carolina Panthers 24–10 to earn their third Super Bowl title.",
+      "Super Bowl 50",
+      0.683
+    ]
+  ],
+  "chart": [
+    0.6826423436398703
+  ],
+  "caption": "Top passage similarity per question",
+  "note": "Search covers the first paragraph of 24 SQuAD articles. A retrieved quotation is a candidate for review. Similarity cannot establish factual support.",
+  "source": "SQuAD 1.1",
+  "model": "MiniLM L6 · int8",
+  "parameter": 0.45,
+  "query": "Which NFL team represented the AFC at Super Bowl 50?",
+  "elapsed_ms": 1640,
+  "assets": {
+    "model.onnx": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+    "squad.json": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+  }
+}

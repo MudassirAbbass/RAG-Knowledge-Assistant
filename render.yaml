@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: ma-rag-knowledge-assistant
+    runtime: docker
+    plan: free
+    repo: https://github.com/MudassirAbbass/RAG-Knowledge-Assistant
+    branch: main
+    healthCheckPath: /healthz
+    autoDeploy: false
+    envVars:
+      - key: SECURE_COOKIES
+        value: "1"
+      - key: PUBLIC_DEMO
+        value: "1"

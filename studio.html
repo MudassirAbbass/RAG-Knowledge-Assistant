@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RAG Knowledge Assistant with Controlled Fallbacks</title><link rel="stylesheet" href="/studio.css">
-<script src="/studio.js" defer></script></head>
-<body><main><div class="mast"><b>RAG Knowledge Assistant with Controlled Fallbacks</b><span>Local workspace</span></div>
-<div class="top"><span id="crumb"></span><select id="history" aria-label="Load previous results"></select></div>
-<h1 id="title"></h1><p id="subtitle"></p>
-<div class="columns"><section>
-<div class="bar"><h2>Inputs</h2><button class="link" id="reset">Reset example</button></div>
-<form id="form"><div id="fields"></div>
-<button id="run" type="submit">Analyze documents</button>
-<p class="note">Runs stay on this computer. Use only authorized, de-identified data.</p></form>
-</section><section id="panel"><div class="bar"><h2>Results</h2><span class="tag" id="tag">Ready</span></div><div id="res" aria-live="polite"></div></section></div>
-</main></body></html>
+<title>RAG Knowledge Assistant</title><link rel="stylesheet" href="/studio.css"><script src="/studio.js" defer></script></head>
+<body><main>
+<section id="access" hidden><h2>RAG Knowledge Assistant</h2><form id="unlock"><label for="secret">Workspace key</label><input type="password" required id="secret" autocomplete="current-password"><button class="primary">Sign in</button><p id="autherror" role="alert"></p></form></section>
+<div id="workspace">
+<div class="mast"><div class="brand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6v14"/></svg><b>RAG Knowledge Assistant</b></div>
+<nav id="modes" hidden><button id="reference">Model study</button><button id="personal">Custom workspace</button></nav>
+<div class="menu"><select id="history" aria-label="Open a saved result"></select><button id="logout" class="link" hidden>Sign out</button></div></div>
+<header><div><span id="crumb"></span><h1 id="title">Source desk</h1><p id="subtitle">Ask a question and inspect the strongest matching sentence.</p></div><svg class="emblem" aria-hidden="true" viewBox="0 0 220 116" stroke="currentColor" stroke-width="1.2" fill="none"><g opacity="0.23"><path d="M110 30 Q90 5 82 12v48Q85 75 110 99 Q130 75 138 60V12 Q130 5 110 30"/></g><g opacity="0.30000000000000004"><path d="M110 30 Q84 8 75 16v48Q85 75 110 99 Q130 75 145 64V16 Q136 8 110 30"/></g><g opacity="0.37"><path d="M110 30 Q78 11 68 20v48Q85 75 110 99 Q130 75 152 68V20 Q142 11 110 30"/></g><g opacity="0.44000000000000006"><path d="M110 30 Q72 14 61 24v48Q85 75 110 99 Q130 75 159 72V24 Q148 14 110 30"/></g><g opacity="0.51"><path d="M110 30 Q66 17 54 28v48Q85 75 110 99 Q130 75 166 76V28 Q154 17 110 30"/></g><g opacity="0.5800000000000001"><path d="M110 30 Q60 20 47 32v48Q85 75 110 99 Q130 75 173 80V32 Q160 20 110 30"/></g><g opacity="0.65"><path d="M110 30 Q54 23 40 36v48Q85 75 110 99 Q130 75 180 84V36 Q166 23 110 30"/></g><g opacity="0.7200000000000001"><path d="M110 30 Q48 26 33 40v48Q85 75 110 99 Q130 75 187 88V40 Q172 26 110 30"/></g><g opacity="0.79"><path d="M110 30 Q42 29 26 44v48Q85 75 110 99 Q130 75 194 92V44 Q178 29 110 30"/></g><g opacity="0.8600000000000001"><path d="M110 30 Q36 32 19 48v48Q85 75 110 99 Q130 75 201 96V48 Q184 32 110 30"/></g><g opacity="0.93"><path d="M110 30 Q30 35 12 52v48Q85 75 110 99 Q130 75 208 100V52 Q190 35 110 30"/></g></svg></header>
+<div class="columns"><section><div class="bar"><h2>Question</h2><button class="link" id="reset" type="button">Reset</button></div>
+<form id="form"><div id="fields"></div><button id="run" type="submit">Analyze documents</button><p class="note">Use public or de-identified data. Download results before leaving.</p></form>
+</section><section id="panel"><div class="bar"><h2>Retrieved evidence</h2><span class="tag" id="tag">Ready</span></div><div id="res" aria-live="polite"></div></section></div>
+</div></main></body></html>
